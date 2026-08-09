@@ -1,0 +1,24 @@
+# Android
+*.iml
+.gradle
+/local.properties
+/.idea
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+*.apk
+*.aab
+*.ap_
+*.a
+app/build/
+app/release/
+# Kotlin
+*.class
+# Signing
+*.jks
+*.keystore
+# Misc
+.env
+proguard-dump.txt
